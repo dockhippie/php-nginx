@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/nginx:latest-arm@sha256:c5c15e4b8c24b6296d1163a32e6ef04b0f0ef3c138c3ada8f75b259a1bc1879c
+FROM ghcr.io/dockhippie/nginx:latest-arm@sha256:aa403d5f11a40e11076a3a126d17dc8a1f2c2bf4e83705e5ec2735679bb3464c
 
 WORKDIR /srv/www
 CMD ["/usr/bin/container"]
